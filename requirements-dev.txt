@@ -6,7 +6,7 @@ pytest==9.2.0
 # Gauntlet 工具链（仅开发期使用，不进 requirements.txt）
 pytest-cov==7.1.0
 diff-cover==11.0.4
-hypothesis==6.170.16
+hypothesis==6.170.17
 pytest-randomly==5.1.0
 ruff==0.17.6
 mypy==2.4.1
